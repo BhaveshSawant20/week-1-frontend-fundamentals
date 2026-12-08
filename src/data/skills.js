@@ -1,0 +1,42 @@
+export const skillCategories = [
+  {
+    id: 'frontend',
+    label: 'Frontend',
+    icon: 'Layout',
+    isPrimary: true,
+    description: 'Core web technologies and component frameworks for responsive interfaces.',
+    skills: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Next.js', 'TypeScript', 'Tailwind CSS'],
+  },
+  {
+    id: 'programming',
+    label: 'Programming',
+    icon: 'Code2',
+    isPrimary: false,
+    description: 'General-purpose languages for software logic, algorithms, and querying.',
+    skills: ['Java', 'Python', 'C++', 'SQL'],
+  },
+  {
+    id: 'backend',
+    label: 'Backend & Database',
+    icon: 'Database',
+    isPrimary: false,
+    description: 'Server runtimes, databases, and BaaS platforms for full-stack applications.',
+    skills: ['Node.js', 'MongoDB', 'Supabase', 'Firebase', 'Prisma'],
+  },
+  {
+    id: 'ai-ds',
+    label: 'AI & Data Science',
+    icon: 'Cpu',
+    isPrimary: false,
+    description: 'Libraries used across computer vision, data analysis, and ML prototypes.',
+    skills: ['OpenCV', 'NumPy', 'Pandas', 'Matplotlib', 'Scikit-learn', 'Streamlit'],
+  },
+  {
+    id: 'tools',
+    label: 'Tools',
+    icon: 'Wrench',
+    isPrimary: false,
+    description: 'Version control, API testing, notebooks, and deployment workflow tools.',
+    skills: ['Git', 'GitHub', 'VS Code', 'Postman', 'Jupyter Notebook', 'Vercel'],
+  },
+];

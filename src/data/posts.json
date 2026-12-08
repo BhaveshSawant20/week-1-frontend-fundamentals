@@ -1,0 +1,206 @@
+[
+  {
+    "id": "semantic-html-accessibility-foundations",
+    "title": "Why Semantic HTML5 Still Matters in Modern React Apps",
+    "category": "Web Development",
+    "date": "2026-11-28",
+    "readingTime": "5 min read",
+    "author": "Bhavesh Sawant",
+    "featured": true,
+    "excerpt": "Diving into why landmarks like header, main, nav, article, and footer make React interfaces dramatically more accessible, maintainable, and keyboard-friendly.",
+    "tags": ["HTML5", "Accessibility", "React", "Semantic Web"],
+    "content": [
+      "When building Single Page Applications with React, it is surprisingly easy to fall into the habit of wrapping everything in generic div elements. While the visual output might look identical on screen, assistive technologies, keyboard users, and search engines rely heavily on meaningful document structure.",
+      "Using semantic landmarks such as <header>, <nav>, <main>, <section>, <article>, and <footer> gives screen readers an instant map of the page. Users can jump straight to the primary content or skip repetitive navigation links without tabbing through dozens of interactive items.",
+      "Beyond accessibility, semantic HTML simplifies CSS architecture and component reasoning. Native elements like <button> and <a> come with built-in keyboard handling, focus behavior, and role semantics that would otherwise require error-prone ARIA attributes and custom event handlers.",
+      "In Week 1 of practicing frontend fundamentals, pairing clean HTML5 structure with modular React components has been one of the highest-leverage habits to adopt early."
+    ]
+  },
+  {
+    "id": "thinking-in-reusable-react-components",
+    "title": "Designing Reusable React Components with Props and Composition",
+    "category": "Web Development",
+    "date": "2026-11-22",
+    "readingTime": "6 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Practical patterns for turning repetitive UI blocks into flexible Header, Card, Button, and Form components without over-engineering.",
+    "tags": ["React", "Component Design", "Props", "UI Architecture"],
+    "content": [
+      "Reusability in React starts with identifying visual and behavioral patterns that repeat across pages—such as buttons, surface cards, navigation bars, and validated input forms.",
+      "Instead of hardcoding layout variations for every section, passing clean props like variant, size, children, and optional slots (header, footer) allows a single Card component to power education highlights, project previews, and blog posts consistently.",
+      "A good rule of thumb is to keep base primitives small and focused. When a component accepts standard props and delegates specialized layout to wrapper components like ProjectCard or BlogCard, both readability and maintainability improve.",
+      "Composition also keeps state localized: the Form component manages input feedback and validation cleanly while parent sections only handle the domain-specific data."
+    ]
+  },
+  {
+    "id": "css-grid-and-flexbox-mental-model",
+    "title": "A Practical Mental Model for CSS Flexbox vs. CSS Grid",
+    "category": "Web Development",
+    "date": "2026-11-16",
+    "readingTime": "5 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "How to decide between Flexbox and Grid when building responsive navbars, card galleries, and multi-column developer portfolios.",
+    "tags": ["CSS3", "Flexbox", "CSS Grid", "Responsive Design"],
+    "content": [
+      "Choosing between Flexbox and CSS Grid becomes effortless once you separate one-dimensional alignment from two-dimensional page structure.",
+      "Flexbox shines when items flow along a single axis—such as navbar links, badge groups, button rows, or card footers where elements need to wrap and align cleanly.",
+      "CSS Grid excels when you want predictable column and row tracks across a container, like a 3-column blog gallery that adapts gracefully to 2 columns on tablet and 1 column on mobile.",
+      "Combining both—Grid for the overall section layout and Flexbox inside individual cards—eliminates brittle margin hacks and keeps responsive stylesheets concise."
+    ]
+  },
+  {
+    "id": "usestate-and-controlled-forms-react",
+    "title": "Handling Form Validation Cleanly with React useState",
+    "category": "Programming",
+    "date": "2026-11-10",
+    "readingTime": "6 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Building responsive, accessible client-side form validation with controlled inputs, inline field errors, and clear submission states.",
+    "tags": ["React Hooks", "useState", "Forms", "JavaScript"],
+    "content": [
+      "Forms are where users interact most directly with an application, yet poor validation feedback can quickly make an interface feel broken.",
+      "Using controlled components with React's useState hook keeps every input value, validation error map, and submission status synchronized in one predictable place.",
+      "Clearing a field's error message as soon as the user corrects their input—combined with clear aria-invalid attributes and descriptive inline messages—creates a much smoother experience than waiting until submit.",
+      "Even before connecting a backend API, designing a clean validation pipeline prepares your UI for real-world asynchronous requests and error recovery."
+    ]
+  },
+  {
+    "id": "es6-array-methods-for-ui-state",
+    "title": "JavaScript ES6+ Patterns Every Frontend Developer Uses Daily",
+    "category": "Programming",
+    "date": "2026-11-04",
+    "readingTime": "4 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "From destructuring props to immutable filtering and sorting with map, filter, and sort in modern React interfaces.",
+    "tags": ["JavaScript", "ES6+", "Array Methods", "Clean Code"],
+    "content": [
+      "Modern React code leans heavily on expressive ES6+ JavaScript features. Destructuring objects and props immediately clarifies what data a component depends on.",
+      "When building interactive features like a blog search and category filter, pure array methods such as .filter(), .map(), and non-mutating .sort() on shallow copies ensure React state stays immutable and predictable.",
+      "Template literals, optional chaining (?.), and nullish coalescing (??) further cut down defensive boilerplate when rendering optional metadata like live demo URLs or tags.",
+      "Mastering these core language primitives makes picking up frameworks like React or Next.js feel natural rather than magical."
+    ]
+  },
+  {
+    "id": "understanding-word2vec-and-xgboost-pipelines",
+    "title": "Combining Text Embeddings and Gradient Boosting in Applied ML",
+    "category": "AI",
+    "date": "2026-10-27",
+    "readingTime": "7 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Exploring how dense vector representations from Word2Vec pair with tree-based classifiers like XGBoost on structured text tasks.",
+    "tags": ["AI", "Machine Learning", "Word2Vec", "XGBoost"],
+    "content": [
+      "Not every machine learning task requires a massive transformer model. For many structured text classification problems, combining lightweight embeddings with gradient boosted trees offers fast training and solid interpretability.",
+      "Word2Vec learns dense vector representations that capture semantic similarity between tokens based on their surrounding context. Averaging or pooling token vectors turns variable-length text into fixed-size numerical features.",
+      "Those dense vectors can then be combined with engineered domain features and passed into XGBoost, which excels at modeling non-linear interactions across tabular features.",
+      "Working on applied ML prototypes like True Link highlights how choosing the right-sized model keeps iteration cycles fast and practical."
+    ]
+  },
+  {
+    "id": "computer-vision-attendance-lessons",
+    "title": "Building Real-World Computer Vision Prototypes with Python & Streamlit",
+    "category": "AI",
+    "date": "2026-10-19",
+    "readingTime": "6 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Notes from combining OpenCV, DeepFace, Streamlit, and Supabase to turn facial recognition models into usable applications.",
+    "tags": ["AI", "Computer Vision", "Python", "Streamlit"],
+    "content": [
+      "Training or running a face recognition model in a notebook is only half the problem—turning it into an application someone can actually use requires handling camera input, storage, latency, and clear feedback.",
+      "While developing Face Orbit with Python, Streamlit, DeepFace, and Supabase, separating image capture from embedding comparison and database persistence kept the architecture clean and debuggable.",
+      "Streamlit makes it fast to validate workflows and inspect predictions visually, while a managed Postgres backend like Supabase handles structured attendance records reliably.",
+      "The biggest takeaway from building end-to-end AI tools is that user experience and data reliability matter just as much as model accuracy."
+    ]
+  },
+  {
+    "id": "blockchain-certificate-verification-concepts",
+    "title": "How Cryptographic Hashing Improves Digital Credential Verification",
+    "category": "Technology",
+    "date": "2026-10-11",
+    "readingTime": "5 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "A look at tamper-evident verification workflows and why immutable record anchoring helps solve fake credential challenges.",
+    "tags": ["Technology", "Blockchain", "Security", "Verification"],
+    "content": [
+      "Academic and training certificates are still frequently verified through slow manual emails or easily forged PDF files.",
+      "By computing a cryptographic hash of a certificate's canonical data and anchoring a verification record on-chain, anyone with the verification reference can confirm whether a document has been altered.",
+      "Building VERIFLY underscored an important engineering lesson: decentralized verification only becomes useful when paired with a straightforward web interface for issuers and verifiers.",
+      "Good developer tooling and clear UI states hide cryptographic complexity behind a single, trustworthy check."
+    ]
+  },
+  {
+    "id": "dark-ui-design-principles-for-developers",
+    "title": "Crafting Clean Dark-Mode Interfaces Without Visual Fatigue",
+    "category": "Technology",
+    "date": "2026-10-03",
+    "readingTime": "5 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Why deep navy-charcoal surfaces, subtle hairline borders, and restrained accent colors beat pure black and neon gradients.",
+    "tags": ["UI/UX", "Design Systems", "Dark Mode", "CSS"],
+    "content": [
+      "A common mistake in dark-themed developer portfolios is pairing pure #000000 backgrounds with harsh pure-white text and saturated gradients on every card.",
+      "Deep charcoal and slate-navy surfaces reduce eye strain while preserving depth. Subtle translucent borders—around 12% to 16% opacity—define card boundaries cleanly without heavy drop shadows.",
+      "Reserving electric indigo or cyan accents for primary calls-to-action, active navigation indicators, and interactive hover states guides the user's eye naturally.",
+      "Whitespace, consistent border radii, and disciplined typography scale do far more heavy lifting than flashy animations."
+    ]
+  },
+  {
+    "id": "balancing-engineering-classes-and-building-projects",
+    "title": "What I Learned Building Projects Alongside CS & Design Engineering",
+    "category": "Student Experience",
+    "date": "2026-09-25",
+    "readingTime": "5 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Reflections on bridging classroom fundamentals in data structures and software design with real-world web applications.",
+    "tags": ["Student Experience", "Engineering", "Learning", "Projects"],
+    "content": [
+      "Studying Computer Science & Design Engineering gives you a strong foundation in algorithms, databases, and systems thinking—but real confidence comes from shipping complete projects.",
+      "When you build a project from scratch, you quickly encounter problems lectures rarely cover: responsive breakpoints breaking on narrow phones, state synchronization bugs, environment configuration, and deployment quirks.",
+      "Consistent small iterations—organizing code into clean modules, writing helpful README documentation, and testing edge cases like empty states—compound quickly over a semester.",
+      "Treating every assignment as a real product rather than a throwaway exercise is one of the best habits a student developer can build."
+    ]
+  },
+  {
+    "id": "git-workflows-and-github-hygiene-for-students",
+    "title": "Git & GitHub Habits That Make Your Repositories Stand Out",
+    "category": "Student Experience",
+    "date": "2026-09-17",
+    "readingTime": "4 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "Why thoughtful .gitignore files, clear commit messages, and structured READMEs turn student repos into professional portfolios.",
+    "tags": ["Git", "GitHub", "Documentation", "Best Practices"],
+    "content": [
+      "Your GitHub repository is often the first impression another developer or recruiter sees before they ever run your code.",
+      "Keeping node_modules, build outputs, and environment secrets out of version control with a proper .gitignore keeps repositories lightweight and secure.",
+      "Pairing meaningful commit messages with a README that covers project goals, folder structure, tech stack, and local setup commands shows respect for anyone reviewing your work.",
+      "Clean repository hygiene takes only a few extra minutes, yet immediately elevates the quality of any frontend or full-stack project."
+    ]
+  },
+  {
+    "id": "vite-modern-frontend-build-speed",
+    "title": "Why Vite Changed the Local Frontend Development Workflow",
+    "category": "Technology",
+    "date": "2026-09-09",
+    "readingTime": "4 min read",
+    "author": "Bhavesh Sawant",
+    "featured": false,
+    "excerpt": "How native ES modules in development and optimized Rollup/Rolldown production bundling keep React iteration fast.",
+    "tags": ["Vite", "React", "Build Tools", "Performance"],
+    "content": [
+      "Waiting tens of seconds for a bundler to rebuild after a small CSS tweak used to interrupt developer flow constantly.",
+      "Vite serves source modules over native browser ESM during development, keeping server startup nearly instantaneous and Hot Module Replacement crisp even as components grow.",
+      "When it is time to ship, running npm run build produces an optimized, tree-shaken bundle ready for static hosts like Vercel or GitHub Pages.",
+      "Understanding how your build tool resolves assets, environment variables, and base paths makes debugging production deployments much easier."
+    ]
+  }
+]

@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Responsive Breakpoints (Desktop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero__grid,
+  .about-grid,
+  .contact-grid,
+  .featured-post {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    padding-block: 4rem 3.25rem;
+  }
+
+  .section {
+    padding-block: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar__links,
+  .navbar__actions .btn-desktop-only {
+    display: none;
+  }
+
+  .navbar__toggle {
+    display: inline-flex;
+  }
+
+  .projects-grid,
+  .experience-grid,
+  .blog-grid,
+  .form__row,
+  .about__highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+  }
+
+  .modal-dialog {
+    padding: 1.4rem;
+    max-height: 92vh;
+  }
+
+  .footer__grid {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .section {
+    padding-block: 3.25rem;
+  }
+
+  .hero {
+    padding-block: 3rem 2.5rem;
+  }
+
+  .hero__cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__cta-group .btn {
+    width: 100%;
+  }
+
+  .card {
+    padding: 1.25rem;
+  }
+
+  .blog-controls__top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .blog-search {
+    min-width: 0;
+  }
+
+  .blog-sort {
+    justify-content: space-between;
+  }
+
+  .scroll-top {
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
