@@ -31,3 +31,6 @@ dist-ssr
 # Build & coverage artifacts
 coverage
 *.tsbuildinfo
+
+# Vercel local link metadata
+.vercel
