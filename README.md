@@ -148,6 +148,7 @@ npm run preview
 
 ## Links
 
+- **Live Website**: [https://week-1-frontend-fundamentals.vercel.app](https://week-1-frontend-fundamentals.vercel.app)
 - **GitHub Repository**: [https://github.com/BhaveshSawant20/week-1-frontend-fundamentals](https://github.com/BhaveshSawant20/week-1-frontend-fundamentals)
 - **GitHub Profile**: [https://github.com/BhaveshSawant20](https://github.com/BhaveshSawant20)
 - **LinkedIn**: [https://www.linkedin.com/in/bhaveshsawant20/](https://www.linkedin.com/in/bhaveshsawant20/)
